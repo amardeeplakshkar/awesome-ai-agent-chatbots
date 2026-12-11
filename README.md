@@ -1,0 +1,66 @@
+# 🤖 Awesome AI Agent Chatbots
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
+
+A curated list of AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps.
+
+## Why This List
+
+AI agents are moving into the chat apps people already use every day. Instead of opening a separate dashboard, you talk to the agent in Discord, Telegram, Slack or WhatsApp and it answers, runs tools and gets work done there. This list keeps it simple: 20 AI agent chatbot tools, covering open-source IM bot platforms, no-code chatbot builders, customer support chatbots, and chatbot frameworks and SDKs. General coding agents and chat apps with no bot platform do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Open-Source IM Bot Platforms
+- No-Code Chatbot Builders
+- Customer Support Chatbots
+- Chatbot Frameworks and SDKs
+- Contributing
+- License
+
+## Open-Source IM Bot Platforms
+
+| Tool | What it does |
+| --- | --- |
+| [LangBot](https://github.com/langbot-app/LangBot) | Open-source platform for building AI bots for Discord, Telegram, Slack, WeChat, QQ and more chat apps. |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Open-source AI agent framework that turns LLMs into personal agents with multi-channel messaging. |
+| [Hexabot](https://github.com/Hexastack/hexabot) | Open-source AI chatbot builder for multi-channel, multilingual bots with a visual flow editor. |
+| [nanobot](https://github.com/hkuds/nanobot) | Lightweight personal AI assistant framework with MCP support and 9+ chat channels. |
+| [ClaudeClaw](https://github.com/sbusso/claudeclaw) | Persistent agent orchestrator for Claude Code with multi-channel routing to Slack, WhatsApp and Telegram. |
+| [MateClaw](https://github.com/matevip/mateclaw) | Open-source personal AI operating system with 8 IM channels sharing the same agent. |
+
+## No-Code Chatbot Builders
+
+| Tool | What it does |
+| --- | --- |
+| [Botpress](https://botpress.com) | No-code platform for building AI chatbots and agents with visual flows and integrations. |
+| [Coze Studio](https://github.com/coze-dev/coze-studio) | Open-source AI agent development platform with visual tools for building and publishing chatbots and agents. |
+| [Dify](https://dify.ai) | Open-source platform for building AI apps and chatbots with workflows, RAG and tools. |
+| [Typebot](https://typebot.io) | Open-source chatbot builder for conversational forms and chatbots you can embed anywhere. |
+| [Voiceflow](https://www.voiceflow.com) | No-code platform for designing and building AI chat agents for chat and voice. |
+| [Flowise](https://flowiseai.com) | Open-source low-code tool for building LLM apps and chatbots with drag-and-drop flows. |
+
+## Customer Support Chatbots
+
+| Tool | What it does |
+| --- | --- |
+| [Chatwoot](https://www.chatwoot.com) | Open-source customer support platform with AI chatbots across live chat, email and messaging apps. |
+| [Tiledesk](https://tiledesk.com) | Open-source multi-channel live chat platform with AI chatbots and human handover. |
+| [Cossistant](https://www.cossistant.com) | Customer support platform with headless chat widgets and configurable AI support agents. |
+| [TGO](https://github.com/tgoai/tgo) | Open-source AI agent platform for customer service with multi-agent orchestration and RAG. |
+
+## Chatbot Frameworks and SDKs
+
+| Tool | What it does |
+| --- | --- |
+| [Rasa](https://rasa.com) | Open-source framework for building contextual AI assistants and chatbots. |
+| [Microsoft Bot Framework](https://dev.botframework.com) | SDK and tools for building enterprise chatbots for Teams, Slack, web chat and more. |
+| [BotMan](https://botman.io) | PHP framework for building chatbots for messaging apps, web chat and voice assistants. |
+| [Langflow](https://www.langflow.org) | Open-source visual framework for building AI agents and chatbots with LangChain. |
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first: one clean line per entry, a real link that loads, and only AI agent chatbots for messaging apps.
+
+## License
+
+[CC0-1.0](LICENSE) - free to use, copy and share.
