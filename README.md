@@ -1,12 +1,12 @@
 # 🤖 Awesome AI Agent Chatbots
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
 
 A curated list of AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps.
 
 ## Why This List
 
-AI agents are moving into the chat apps people already use every day. Instead of opening a separate dashboard, you talk to the agent in Discord, Telegram, Slack or WhatsApp and it answers, runs tools and gets work done there. This list keeps it simple: 23 AI agent chatbot tools, covering open-source IM bot platforms, no-code chatbot builders, customer support chatbots, and chatbot frameworks and SDKs. General coding agents and chat apps with no bot platform do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents are moving into the chat apps people already use every day. Instead of opening a separate dashboard, you talk to the agent in Discord, Telegram, Slack or WhatsApp and it answers, runs tools and gets work done there. This list keeps it simple: 24 AI agent chatbot tools, covering open-source IM bot platforms, no-code chatbot builders, customer support chatbots, and chatbot frameworks and SDKs. General coding agents and chat apps with no bot platform do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -29,6 +29,7 @@ AI agents are moving into the chat apps people already use every day. Instead of
 | [MateClaw](https://github.com/matevip/mateclaw) | Open-source personal AI operating system with 8 IM channels sharing the same agent. |
 | [Switchboard](https://useswitchboard.chat/) | Free open-source relay that puts your AI agents into Telegram and WhatsApp chats and groups, with a session and memory per chat. |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | Open-source agent chatbot platform for Telegram, Discord, Slack, QQ, WeChat and more chat apps, with plugins and MCP. |
+| [AgentConnect](https://github.com/agentconnect-md/agentconnect) | Open-source platform where teams and multiple AI agents work together across Slack, Teams, Discord, Telegram, WeChat and more chat apps. |
 
 ## No-Code Chatbot Builders
 
