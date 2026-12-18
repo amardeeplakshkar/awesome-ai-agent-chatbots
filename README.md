@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
 
-A curated list of AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps.
+A curated list of 27 AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,12 +10,13 @@ AI agents are moving into the chat apps people already use every day. Instead of
 
 ## Contents
 
-- Open-Source IM Bot Platforms
-- No-Code Chatbot Builders
-- Customer Support Chatbots
-- Chatbot Frameworks and SDKs
-- Contributing
-- License
+- [Open-Source IM Bot Platforms (11)](#open-source-im-bot-platforms)
+- [No-Code Chatbot Builders (6)](#no-code-chatbot-builders)
+- [Customer Support Chatbots (4)](#customer-support-chatbots)
+- [Chatbot Frameworks and SDKs (6)](#chatbot-frameworks-and-sdks)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Open-Source IM Bot Platforms
 
@@ -30,7 +31,7 @@ AI agents are moving into the chat apps people already use every day. Instead of
 | [Switchboard](https://useswitchboard.chat/) | Free open-source relay that puts your AI agents into Telegram and WhatsApp chats and groups, with a session and memory per chat. |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | Open-source agent chatbot platform for Telegram, Discord, Slack, QQ, WeChat and more chat apps, with plugins and MCP. |
 | [AgentConnect](https://github.com/agentconnect-md/agentconnect) | Open-source platform where teams and multiple AI agents work together across Slack, Teams, Discord, Telegram, WeChat and more chat apps. |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Open-source self-hostable AI coworker workspace with Slack and Teams frontends, any model and any AG-UI agent, free local license for personal use. | |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Open-source self-hostable AI coworker workspace with Slack and Teams frontends, any model and any AG-UI agent, free local license for personal use. |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Free MIT open-source agent from Nous Research with persistent memory and messaging on Telegram, WhatsApp, Slack, Discord, Signal and email |
 
 ## No-Code Chatbot Builders
@@ -63,6 +64,19 @@ AI agents are moving into the chat apps people already use every day. Instead of
 | [Langflow](https://www.langflow.org) | Open-source visual framework for building AI agents and chatbots with LangChain. |
 | [Vercel Chat SDK](https://chat-sdk.dev) | TypeScript SDK for building one AI agent bot across Slack, Teams, Discord, Telegram, WhatsApp and more chat platforms. |
 | [Laravel Converse](https://laravel.com/php/ai/converse) | Open-source Laravel package that connects AI agents to Slack, Telegram, GitHub, Microsoft Teams and web chat with one API. |
+
+## Related Lists
+
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build, test and ship code
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent agents that keep working for hours or days
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworkers that run on your own machine
+- [Awesome AI Email Agents](https://github.com/amardeeplakshkar/awesome-ai-email-agents) - AI inbox assistants that triage email and draft replies
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - permanently free LLM APIs
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - tools that let agents stream live interfaces
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code, Codex and Cursor
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control Claude Code, Codex and Cursor from your phone
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
+- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools that let AI agents browse and automate the web
 
 ## Contributing
 
