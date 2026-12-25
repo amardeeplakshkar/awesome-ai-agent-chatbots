@@ -56,7 +56,7 @@ AI agents are moving into the chat apps people already use every day. Instead of
 | [Cossistant](https://www.cossistant.com) | Customer support platform with headless chat widgets and configurable AI support agents. |
 | [TGO](https://github.com/tgoai/tgo) | Open-source AI agent platform for customer service with multi-agent orchestration and RAG. |
 | [Ecbot](https://github.com/blackmouse572/ecbot) | Open-source AI sales and support agent for shops that keeps one customer profile across Messenger, Zalo, WhatsApp and Telegram and completes orders in chat. |
-| [ExoChat](https://exo-chat.com/ai-chatbot-for-customer-service/?utm_source=github-aiagentchatbots&utm_medium=github&utm_campaign=exochat) | AI customer service agent that answers support questions in WhatsApp, Instagram, Messenger and website chat, with handover to a person. |
+| [ExoChat](https://exo-chat.com/ai-chatbot-for-customer-service/) | AI customer service agent that answers support questions in WhatsApp, Instagram, Messenger and website chat, with handover to a person. |
 
 ## Chatbot Frameworks and SDKs
 
