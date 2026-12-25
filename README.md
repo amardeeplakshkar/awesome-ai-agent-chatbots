@@ -68,7 +68,7 @@ AI agents are moving into the chat apps people already use every day. Instead of
 | [BotMan](https://botman.io) | PHP framework for building chatbots for messaging apps, web chat and voice assistants. |
 | [Langflow](https://www.langflow.org) | Open-source visual framework for building AI agents and chatbots with LangChain. |
 | [Vercel Chat SDK](https://chat-sdk.dev) | TypeScript SDK for building one AI agent bot across Slack, Teams, Discord, Telegram, WhatsApp and more chat platforms. |
-| [Laravel Converse](https://laravel.com/php/ai/converse) | Open-source Laravel package that connects AI agents to Slack, Telegram, GitHub, Microsoft Teams and web chat with one API. 
+| [Laravel Converse](https://laravel.com/php/ai/converse) | Open-source Laravel package that connects AI agents to Slack, Telegram, GitHub, Microsoft Teams and web chat with one API. |
 | [chatflow-agent](https://github.com/GustavoBaranda/chatflow-agent) | Lightweight async Python framework for multi-agent chatbot swarms on WhatsApp and Telegram, with handoffs, SQLite persistence and turn rollback. |
 
 ## Related Lists
