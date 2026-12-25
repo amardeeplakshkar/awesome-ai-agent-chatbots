@@ -1,16 +1,16 @@
 # 🤖 Awesome AI Agent Chatbots
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
 
-A curated list of 32 AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps. Every entry is verified before listing.
+A curated list of 33 AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps. Every entry is verified before listing.
 
 ## Why This List
 
-AI agents are moving into the chat apps people already use every day. Instead of opening a separate dashboard, you talk to the agent in Discord, Telegram, Slack or WhatsApp and it answers, runs tools and gets work done there. This list keeps it simple: 32 AI agent chatbot tools, covering open-source IM bot platforms, no-code chatbot builders, customer support chatbots, and chatbot frameworks and SDKs. General coding agents and chat apps with no bot platform do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents are moving into the chat apps people already use every day. Instead of opening a separate dashboard, you talk to the agent in Discord, Telegram, Slack or WhatsApp and it answers, runs tools and gets work done there. This list keeps it simple: 33 AI agent chatbot tools, covering open-source IM bot platforms, no-code chatbot builders, customer support chatbots, and chatbot frameworks and SDKs. General coding agents and chat apps with no bot platform do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Open-Source IM Bot Platforms (13)](#open-source-im-bot-platforms)
+- [Open-Source IM Bot Platforms (14)](#open-source-im-bot-platforms)
 - [No-Code Chatbot Builders (6)](#no-code-chatbot-builders)
 - [Customer Support Chatbots (6)](#customer-support-chatbots)
 - [Chatbot Frameworks and SDKs (7)](#chatbot-frameworks-and-sdks)
@@ -35,6 +35,7 @@ AI agents are moving into the chat apps people already use every day. Instead of
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Free MIT open-source agent from Nous Research with persistent memory and messaging on Telegram, WhatsApp, Slack, Discord, Signal and email |
 | [Talon](https://github.com/thefalconry/talon) | Multi-platform agentic harness that runs one agent on Telegram, WhatsApp, Discord and Teams with pluggable Claude, Kilo, OpenCode, Codex and OpenAI back ends. |
 | [Nimbot](https://github.com/celeris-it/nimbot) | Self-hosted app that runs persistent AI agents on your own server and reaches them from private Telegram, Discord and WhatsApp chats. |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Free open-source MIT personal AI agent that runs each session in its own Docker container and answers from WhatsApp, Telegram, Slack and Discord. |
 
 ## No-Code Chatbot Builders
 
