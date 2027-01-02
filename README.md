@@ -79,16 +79,16 @@ AI agents are moving into the chat apps people already use every day. Instead of
 
 ## Related Lists
 
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build, test and ship code
-- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent agents that keep working for hours or days
-- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworkers that run on your own machine
-- [Awesome AI Email Agents](https://github.com/amardeeplakshkar/awesome-ai-email-agents) - AI inbox assistants that triage email and draft replies
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - permanently free LLM APIs
-- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - tools that let agents stream live interfaces
-- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code, Codex and Cursor
-- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control Claude Code, Codex and Cursor from your phone
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
-- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools that let AI agents browse and automate the web
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 53 AI coding agents
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 persistent AI agents
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 52 local AI coworkers
+- [Awesome AI Email Agents](https://github.com/amardeeplakshkar/awesome-ai-email-agents) - 29 AI email agents
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 65 permanently free LLM APIs
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for agents
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 96 agent skills for Claude Code
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 68 tools to control coding agents from your phone
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 81 free AI tools
+- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - 55 browser tools for AI agents
 
 ## Contributing
 
