@@ -1,8 +1,8 @@
 # 🤖 Awesome AI Agent Chatbots
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-40-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots)
 
-A curated list of 39 AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps. Every entry is verified before listing.
+A curated list of 40 AI agent chatbots - LangBot, OpenClaw, Botpress, Coze, Dify and more tools that put AI agents inside Discord, Telegram, Slack, WhatsApp, WeChat and other messaging apps. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,7 +10,7 @@ AI agents are moving into the chat apps people already use every day. Instead of
 
 ## Contents
 
-- [Open-Source IM Bot Platforms (19)](#open-source-im-bot-platforms)
+- [Open-Source IM Bot Platforms (20)](#open-source-im-bot-platforms)
 - [No-Code Chatbot Builders (6)](#no-code-chatbot-builders)
 - [Customer Support Chatbots (6)](#customer-support-chatbots)
 - [Chatbot Frameworks and SDKs (8)](#chatbot-frameworks-and-sdks)
@@ -41,6 +41,7 @@ AI agents are moving into the chat apps people already use every day. Instead of
 | [Pots](https://github.com/Crokily/pi-durable-bot) | Free open-source MIT personal agent that lives in Slack, Discord, Telegram, Feishu and WeChat and works from your own computer on your AI subscription, API key or local model, with its own inbox, memory and schedule - the bot runs with full control of your computer and no approval step. |
 | [OpenRustBot](https://github.com/esmworks/openrustbot) | Free open-source MIT Grok Bot alternative in Rust that runs coding agents as bots on your own server, reachable from Telegram, Slack, Discord, Teams and WhatsApp. |
 | [DuDuClaw](https://github.com/zhixuli0406/DuDuClaw) | Free open-source Apache-2.0 platform that turns coding CLIs into AI employees on 11 chat apps, with a judge that reviews results and cost logging, self-hosted. |
+| [PraisonAI](https://github.com/MervinPraison/PraisonAI) | Free open-source MIT framework whose bot gateway runs agent teams on Telegram, Discord, Slack and WhatsApp with memory and per-chat spend caps, fully offline capable. |
 
 ## No-Code Chatbot Builders
 
